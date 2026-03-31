@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Jatin Rasenia  
 
-<!--
-**JatinRasenia/jatinrasenia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Undergraduate at KIET Group of Institutions  
+💻 Passionate Developer | Web Development | C++ Enthusiast  
+🚀 Focused on building efficient solutions and real-world applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 💻 Strong interest in Data Structures & Algorithms  
+- 🌱 Currently learning Full Stack Development  
+- ⚡ Passionate about building real-world projects  
+
+---
+
+## 🛠️ Tech Stack
+- 💻 Languages: C++, Java, Python  
+- 🌐 Web Technologies: HTML, CSS, JavaScript  
+- 🗄️ Database: MySQL  
+- ⚙️ Tools & Platforms: Git, GitHub, VS Code  
+
+---
+
+## 📫 Connect with Me
+- 📧 Email: jatinrasenia@gmail.com  
+- 💼 LinkedIn: https://linkedin.com/in/jatinrasenia  
